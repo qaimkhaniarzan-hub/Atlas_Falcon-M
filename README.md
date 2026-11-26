@@ -12,6 +12,33 @@ Welcome to my project. This readme includes:
 -> Mission Sequence
 
 
+## Project status — 26 November 2026
+
+**Atlas first, Falcon-M after.** Atlas has a hard target of flying by 7 December 2026; Falcon-M design work
+resumes once Atlas has flown. The mission sequence in section 5 is the target end state, not the current state.
+
+| | |
+| :--- | :--- |
+| Where the design is | Geometry measured (V1.0 → V1.4), mass estimated at **1.30 kg** empty, 2D airfoil polars run at Re 100,000 |
+| What is still missing | 3D stability run (no static margin recorded yet), CG table with and without payload, 1:1 printable templates |
+| Hardware | **None built yet** — everything in this repo is design and analysis |
+| Funding | BOM submitted at **$503.64** against a $600 ceiling — awaiting review |
+| Falcon-M | Blockout geometry only: no mass estimate, BOM, electronics or separation mechanism |
+
+Every number in the Calculation folders is an estimate or a simulation until it is replaced by a measurement.
+
+### Scale
+
+![Atlas beside a human figure](Joint/References/render%20scale.png)
+
+*Atlas at its 1.43 m span, shown against a human figure. Renders are illustrative — dimensions live in the
+Calculation sheets, not in the pictures.*
+
+![Falcon-M beside a human figure](Joint/References/Falcon-M_Scale.png)
+
+*Falcon-M at 0.243 m tall in its current blockout, against the same figure. Provisional geometry.*
+
+
 # 1.**Overview**
 **Atlas**
 
@@ -42,7 +69,8 @@ In the repo's Root, there are 4 key files/folders
 
 Each vehicle has its own dedicated engineering files, while the joint folder contains information relevant to the overall system.
 
-Both the ATLAS/ and FALCON-M/ folders contain the following directories:
+Both the ATLAS/ and FALCON-M/ folders are organised around the following directories. They are created as the
+work reaches them, and this README says which ones actually exist instead of listing them all as if they did:
 
 
 BOM: Bill of Materials, listing the components, quantities, specifications, and costs.
@@ -56,6 +84,11 @@ Electronics: Electrical architecture, components, wiring, sensors, controllers, 
 CAD: CAD models, design references, technical drawings, and exported models.
 
 Documentation: Project-specific documentation, design explanations, and technical notes.
+
+**What exists right now:** `Atlas/` has `BOM.csv`, `Calculations/` (Geometry, Mass), `CAD/` (Airfoils, Source
+files) and `Testing/`. `Atlas/Electronics/`, `Atlas/Documentation/` and the `Electronics`, `Documentation` and
+`Testing` folders under `Falcon-M/` do not exist yet. `Falcon-M/` currently has a `README.md`, preliminary
+geometry and a CAD blockout only.
 
 The purpose of separating these directories is to keep the engineering work organised and make it easier to track development.
 

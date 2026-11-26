@@ -1,0 +1,16 @@
+# Blender backup / temp files
+*.blend1
+*.blend2
+*.blend@
+
+# Office lock files (these get committed by accident)
+~$*
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Scratch
+*.tmp
+*.bak

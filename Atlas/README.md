@@ -1,13 +1,13 @@
 
 # Atlas Cargo Airplane
 
-Atlas is a custom scratch-built radio-controlled (RC) cargo airplane designed using foamboard, a twin-motor setup, and modular electronic systems. It is meant to House my custom aerial vehicle called Falcon X
+Atlas is a custom scratch-built radio-controlled (RC) cargo airplane designed using foamboard, a twin-motor setup, and modular electronic systems. It is meant to house my custom aerial vehicle called Falcon-M
 > Both are currently under developement
 > This repository contains the complete Bill of Materials (BOM), 3D design models, 2D printable templates, electrical layouts, and step-by-step build documentation.
 
 <img width="1365" height="768" alt="gaga" src="https://github.com/user-attachments/assets/c4483255-7ae2-4acf-ad6e-42f3077bd0d8" />
 
-> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250).
+> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250). Current BOM: **$503.64** of $600 (see [`BOM.csv`](BOM.csv)).
 
 ---
 
@@ -19,13 +19,13 @@ Since I was young, I've always loved airplanes! Over the last couple of years, I
 
 ## Progress So Far
 
-COMPLETE **Project Scoping & Design:** Defined payload goals, twin-motor configuration, and channel requirements.  
-COMPLETE **Bill of Materials (BOM):** Selected all 20 hardware items, tools, and electronics within the $600 USD budget ceiling.  
-COMPLETE **Repository & CAD Modeling:** Created GitHub project structure and completed full 3D airframe blockout in Blender.  
-BLEHH NOT DONE YET **Verification & Funding:** Finalizing verification approval to secure project grant funds.  
-BLEHH NOT DONE YET **Templates & Printing:** Generating 1:1 scale printable 2D foamboard templates.  
-BLEHH NOT DONE YET **Airframe Build:** Cutting foamboard and assembling the fuselage, wing spar, and control surfaces.  
-BLEHH NOT DONE YET **Electronics & Maiden Flight:** Installing power system, servos, camera, and completing first test flight.  
+✅ **Project Scoping & Design:** Defined payload goals, twin-motor configuration, and channel requirements.  
+✅ **Bill of Materials (BOM):** Selected all 16 line items (tools + electronics + airframe) within the $600 USD budget ceiling: **$482.81** in parts + **$20.83** shipping = **$503.64**.  
+✅ **Repository & CAD Modeling:** Created GitHub project structure and completed full 3D airframe blockout in Blender.  
+⬜ **Verification & Funding:** Finalizing verification approval to secure project grant funds.  
+⬜ **Templates & Printing:** Generating 1:1 scale printable 2D foamboard templates.  
+⬜ **Airframe Build:** Cutting foamboard and assembling the fuselage, wing spar, and control surfaces.  
+⬜ **Electronics & Maiden Flight:** Installing power system, servos, camera, and completing first test flight.  
 
 ---
 
@@ -37,7 +37,7 @@ BLEHH NOT DONE YET **Electronics & Maiden Flight:** Installing power system, ser
 | **Control Channels** | 10 Channels (FlySky i6X + iA10B Receiver) |
 | **Power System** | Twin Brushless Motors + ESCs |
 | **Flight Battery** | 3S LiPo System |
-| **Onboard Camera** | SQ11 1080p HD Action Cam (MicroSD Recording) |
+| **Onboard Camera** | SQ11 1080p action cam — *deferred: removed from the BOM to stay in budget (still counted in the mass sheet at 16 g)* |
 | **Special Features** | Retractable Landing Gear & Payload Parachute Drop |
 
 ---
@@ -46,30 +46,31 @@ BLEHH NOT DONE YET **Electronics & Maiden Flight:** Installing power system, ser
 
 The full component list and budget breakdown are tracked below.
 
-| Item Name | Quantity | Price (SAR) | Price (USD) |
-| :--- | :--- | :--- | :--- |
-| Foam Board | 4 Sheets | 360.00 | $37.20 |
-| Skewer | 100 Pc | 4.50 | $1.22 |
-| Steel Pushrods | 10 | 98.00 | $26.46 |
-| Control Horns / Clevises | 20 Pc | 57.00 | $15.39 |
-| Motor Pack with ESCs | 2 Sets | 126.00 | $34.02 |
-| Controller / Receiver Pack | 1 (i6X + iA10B) | 361.00 | $97.47 |
-| Servos | 10 Pack | 75.00 | $20.25 |
-| Battery | 2 Pcs | 269.00 | $72.63 |
-| Battery Charger | 1 | 112.00 | $30.24 |
-| Landing Gear Base | 3 | 57.00 | $15.39 |
-| Wheels Pack | 1 | 78.00 | $21.06 |
-| Servo Extension Cables | 1 Pack | 59.00 | $15.93 |
-| Glue Gun + Sticks | 1 | 49.00 | $13.23 |
-| Craft Knife | 1 | 45.00 | $12.15 |
-| Soldering Iron Kit | 1 | 106.00 | $28.62 |
-| Velcro Tape | 1 | 42.00 | $11.34 |
-| Hobby Tape | 1 | 28.00 | $7.56 |
-| SQ11 Mini Camera | 1 | 42.00 | $11.34 |
-| MicroSD Card | 1 | 89.00 | $24.03 |
-| **TOTAL** | **20 Items** | **SAR 1,847** | **$496** |
+| Item | Qty | Unit (USD) | Total (USD) | Notes |
+| :--- | ---: | ---: | ---: | :--- |
+| Foam Board | 5 | 6.63 | 33.15 | Building the plane itself |
+| Skewer | 100 | 0.01 | 1.22 | Wing spars |
+| Steel Pushrods | 10 | 2.65 | 26.46 | Connecting servos to surfaces |
+| Control Horns/Clevises | 20 | 0.77 | 15.39 | connecting the surfaces to the pushrods |
+| Motor Pack with ESCs | 2 | 28.20 | 56.40 | motors and ESCs |
+| Controller/Receiver Pack | 1 | 72.64 | 72.64 | MAKE SURE TO SELECT THE i6X+iA10B OPTION OR ELSE I WONT HAVE ENOUGH CHANNELS!! Controller and receiver for controlling |
+| Servos | 10 | 1.94 | 19.35 | moving elevators, ailerons, etc |
+| Battery | 2 | 36.31 | 72.63 | for power |
+| Battery Charger | 1 | 33.14 | 33.14 | powering the power |
+| Landing gear Base | 3 | 19.35 | 58.05 | for the landing gear to go onto |
+| Wheels Pack | 1 | 21.21 | 21.21 | for landing |
+| Servo extension cable | 1 | 15.11 | 15.11 | to make the servos accessible from the main electronics bay |
+| Knife | 1 | 11.40 | 11.40 | cutting foamboard |
+| Soldering Iron kit | 1 | 20.68 | 20.68 | soldering components |
+| Velcro | 1 | 10.34 | 10.34 | securing temporary hatches for access to the electronics bay |
+| Tape | 1 | 15.64 | 15.64 | Taping stuff |
+| **Items subtotal** | **16** | | **482.81** | |
+| Shipping (checkout) | | | 20.83 | reconcile against receipt |
+| **TOTAL SUBMITTED** | | | **503.64** | funding request |
+| Budget ceiling | | | 600.00 | project limit |
+| **Headroom** | | | **96.36** | |
 
-*Note: Direct purchase links are available in the repo's BOM.csv file.*
+*Note: the table above is generated from [`BOM.csv`](BOM.csv), which carries the live purchase links and quantities. The hot glue gun is assumed already owned and is therefore not in the BOM — add it if it needs buying.*
 
 ---
 
@@ -111,6 +112,16 @@ then fly weee
 ## Repository Structure
 
 ```text
-├── README.md             # Complete project documentation and guide
-├── BOM.csv               # Complete Bill of Materials with purchase links
-└── media/                # Build photos, schematics, and flight footage
+Atlas/
+├── README.md
+├── BOM.csv                      # Bill of Materials with purchase links
+├── CAD/
+│   ├── Airfoils/                # NACA 25011 coordinates + airfoil definition
+│   └── Source files/            # Blender source + .glb export
+├── Calculations/
+│   ├── Geometry/                # Atlas-Geometry V1.0 → V1.4 (measured dimensions)
+│   └── Mass/                    # Mass sheet + Mass-Budget.md
+└── Testing/                     # XFLR5 project + Aero-Analysis-Results.md
+```
+
+Build photos, wiring diagrams and flight footage will be added under `media/` once the physical build starts.
