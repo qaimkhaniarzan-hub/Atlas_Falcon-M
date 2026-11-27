@@ -110,6 +110,7 @@ with and without payload, resulting CG positions, and a ballast plan. Static mar
 - [ ] Re-run the XFLR5 stability case at 1.30 kg and 2.00 kg; record neutral point and static margin.
 - [ ] Build the CG table (datum, with/without payload, ballast plan).
 - [ ] Confirm the quoted tail volume from locked tail area and tail arm.
+- [ ] The BOM battery is now a 50C 2200 mAh pack (~190 g vs the 165 g budgeted); add the measured difference when the packs arrive.
 
 ## 7. Revision history
 

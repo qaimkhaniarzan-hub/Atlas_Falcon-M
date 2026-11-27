@@ -7,7 +7,7 @@ Atlas is a custom scratch-built radio-controlled (RC) cargo airplane designed us
 
 <img width="1365" height="768" alt="gaga" src="https://github.com/user-attachments/assets/c4483255-7ae2-4acf-ad6e-42f3077bd0d8" />
 
-> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250). Current BOM: **$503.64** of $600 (see [`BOM.csv`](BOM.csv)).
+> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250). Current BOM: **$443.11** of $600 (see [`BOM.csv`](BOM.csv)).
 
 ---
 
@@ -20,7 +20,7 @@ Since I was young, I've always loved airplanes! Over the last couple of years, I
 ## Progress So Far
 
 ✅ **Project Scoping & Design:** Defined payload goals, twin-motor configuration, and channel requirements.  
-✅ **Bill of Materials (BOM):** Selected all 16 line items (tools + electronics + airframe) within the $600 USD budget ceiling: **$482.81** in parts + **$20.83** shipping = **$503.64**.  
+✅ **Bill of Materials (BOM):** Selected all 16 line items (tools + electronics + airframe) within the $600 USD budget ceiling: **$422.27** in parts + **$20.84** shipping = **$443.11**. Prices re-checked against live listings on 26 November 2026.  
 ✅ **Repository & CAD Modeling:** Created GitHub project structure and completed full 3D airframe blockout in Blender.  
 ⬜ **Verification & Funding:** Finalizing verification approval to secure project grant funds.  
 ⬜ **Templates & Printing:** Generating 1:1 scale printable 2D foamboard templates.  
@@ -48,29 +48,29 @@ The full component list and budget breakdown are tracked below.
 
 | Item | Qty | Unit (USD) | Total (USD) | Notes |
 | :--- | ---: | ---: | ---: | :--- |
-| Foam Board | 5 | 6.63 | 33.15 | Building the plane itself |
-| Skewer | 100 | 0.01 | 1.22 | Wing spars |
-| Steel Pushrods | 10 | 2.65 | 26.46 | Connecting servos to surfaces |
-| Control Horns/Clevises | 20 | 0.77 | 15.39 | connecting the surfaces to the pushrods |
-| Motor Pack with ESCs | 2 | 28.20 | 56.40 | motors and ESCs |
-| Controller/Receiver Pack | 1 | 72.64 | 72.64 | MAKE SURE TO SELECT THE i6X+iA10B OPTION OR ELSE I WONT HAVE ENOUGH CHANNELS!! Controller and receiver for controlling |
-| Servos | 10 | 1.94 | 19.35 | moving elevators, ailerons, etc |
-| Battery | 2 | 36.31 | 72.63 | for power |
-| Battery Charger | 1 | 33.14 | 33.14 | powering the power |
-| Landing gear Base | 3 | 19.35 | 58.05 | for the landing gear to go onto |
-| Wheels Pack | 1 | 21.21 | 21.21 | for landing |
-| Servo extension cable | 1 | 15.11 | 15.11 | to make the servos accessible from the main electronics bay |
-| Knife | 1 | 11.40 | 11.40 | cutting foamboard |
-| Soldering Iron kit | 1 | 20.68 | 20.68 | soldering components |
-| Velcro | 1 | 10.34 | 10.34 | securing temporary hatches for access to the electronics bay |
-| Tape | 1 | 15.64 | 15.64 | Taping stuff |
-| **Items subtotal** | **16** | | **482.81** | |
-| Shipping (checkout) | | | 20.83 | reconcile against receipt |
-| **TOTAL SUBMITTED** | | | **503.64** | funding request |
+| Foam Board | 5 | 6.67 | 33.35 | 5 mm Roco, 100 × 70 cm, SR 25 each at Jarir |
+| Bamboo Skewers (100 pcs) | 1 | 0.82 | 0.82 | Wing spars and pushrod sleeves |
+| Steel Pushrods 1.2 × 400 mm (30 pcs) | 1 | 12.80 | 12.80 | 1.2 mm is thin — sleeve the long tail runs |
+| Control Horns + Clevises (20 sets) | 1 | 15.65 | 15.65 | 4-hole horns and clevises |
+| Motor Pack: 1000KV + 40A ESC + 10×6 prop + SG90 | 2 | 28.27 | 56.53 | Twin setup — confirm 1000KV still matches the thrust numbers |
+| Transmitter + Receiver (FS-i6X + iA10B, 10 ch) | 1 | 103.03 | 103.03 | 10 ch needed; the iA6B 6 ch combo is $75.45 but has too few outputs |
+| SG90 Servos (10 pcs) | 1 | 15.97 | 15.97 | 9 g servos, 10 in the set |
+| LiPo 3S 2200 mAh 50C XT60 (3-pack) | 1 | 54.72 | 54.72 | 3 packs = 3 flights; ~190 g each vs 165 g budgeted |
+| B3 LiPo Charger (2S–3S) | 1 | 19.58 | 19.58 | 10 W — about 3 h per pack |
+| Retractable Landing Gear (3 mm) | 3 | 16.58 | 49.75 | 1.1 m class — check it carries ~1.3 kg |
+| Wheels (5 pairs) | 1 | 21.58 | 21.58 | 3 mm axle |
+| Servo Extension Cables (10 × 30 cm) | 1 | 13.68 | 13.68 | 30 cm only covers mid-body runs |
+| Hobby Knife Set (10 blades) | 1 | 11.48 | 11.48 | Precision knife + spare blades |
+| Soldering Iron Kit (60 W) | 1 | 5.73 | 5.73 | Includes solder, 5 tips, sucker, stand |
+| Hook-and-Loop Velcro Strips | 1 | 4.24 | 4.24 | Hatch and battery securing |
+| Masking Tape 50 mm × 25 yd | 2 | 1.68 | 3.36 | Hinge taping and masking |
+| **Items subtotal** | **16** | | **422.27** | |
+| Shipping (checkout allowance) | | | 20.84 | most lines ship free above SAR 250 |
+| **TOTAL** | | | **443.11** | funding request |
 | Budget ceiling | | | 600.00 | project limit |
-| **Headroom** | | | **96.36** | |
+| **Headroom** | | | **156.89** | |
 
-*Note: the table above is generated from [`BOM.csv`](BOM.csv), which carries the live purchase links and quantities. The hot glue gun is assumed already owned and is therefore not in the BOM — add it if it needs buying.*
+*Prices from live amazon.sa / Jarir listings on **26 November 2026**, converted at the pegged rate SAR 3.75 = USD 1.00. [`BOM.csv`](BOM.csv) carries the purchase links. The hot glue gun is assumed already owned. The $503.64 request was submitted before this price check — the corrected figure is $443.11.*
 
 ---
 
