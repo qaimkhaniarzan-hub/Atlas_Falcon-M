@@ -39,17 +39,19 @@ arrives.
 | SQ11 camera | 1 | 15 | 15 |
 | MicroSD card | 1 | 0.5 | 1 |
 | **Avionics subtotal** | | | **189** |
-| Retract gear bases and struts | 3 | 22 | 66 |
+| Fixed gear legs, 3 mm wire | 3 | 14 | 42 |
+| Gear brackets (printed/ply) | 3 | 6 | 18 |
 | Wheels | 3 | 10 | 30 |
-| **Landing gear subtotal** | | | **96** |
+| **Landing gear subtotal** | | | **90** |
 | 3S 2200 mAh LiPo (one in flight) | 1 | 165 | 165 |
 | Velcro | - | - | 10 |
 | Hobby tape | - | - | 12 |
 | Extra glue, hinges, servo mounts | - | - | 25 |
 | **Battery and misc subtotal** | | | **212** |
-| **TOTAL (empty of Falcon-M)** | | | **1,303** |
+| **TOTAL (empty of Falcon-M)** | | | **1,297** |
 
-Check: 560 + 246 + 189 + 96 + 212 = 1,303 g.
+Check: 560 + 246 + 189 + 90 + 212 = 1,297 g. The 3 × 22 g retract units were replaced by wire legs and brackets
+in the DIY pass, so this is an estimate until the wire is cut and weighed.
 
 **Note:** 16 g of that total is the SQ11 camera + MicroSD card, which were **removed from the BOM** to stay in
 budget. The sheet still counts them. Either mark them as 'if fitted' or delete the rows when the estimate is

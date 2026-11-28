@@ -7,7 +7,7 @@ Atlas is a custom scratch-built radio-controlled (RC) cargo airplane designed us
 
 <img width="1365" height="768" alt="gaga" src="https://github.com/user-attachments/assets/c4483255-7ae2-4acf-ad6e-42f3077bd0d8" />
 
-> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250). Current BOM: **$443.11** of $600 (see [`BOM.csv`](BOM.csv)).
+> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250). Current BOM: **$328.86** of $600 (see [`BOM.csv`](BOM.csv)).
 
 ---
 
@@ -20,7 +20,7 @@ Since I was young, I've always loved airplanes! Over the last couple of years, I
 ## Progress So Far
 
 ✅ **Project Scoping & Design:** Defined payload goals, twin-motor configuration, and channel requirements.  
-✅ **Bill of Materials (BOM):** Selected all 16 line items (tools + electronics + airframe) within the $600 USD budget ceiling: **$422.27** in parts + **$20.84** shipping = **$443.11**. Prices re-checked against live listings on 26 November 2026.  
+✅ **Bill of Materials (BOM):** Trimmed to 13 line items (tools + electronics + airframe) inside the $600 USD budget ceiling: **$308.02** in parts + **$20.84** shipping = **$328.86**. Prices re-checked against live listings on 26 November 2026. The landing gear, control horns and pushrods are made from the STEP parts instead of bought.  
 ✅ **Repository & CAD Modeling:** Created GitHub project structure and completed full 3D airframe blockout in Blender.  
 ⬜ **Verification & Funding:** Finalizing verification approval to secure project grant funds.  
 ⬜ **Templates & Printing:** Generating 1:1 scale printable 2D foamboard templates.  
@@ -34,11 +34,11 @@ Since I was young, I've always loved airplanes! Over the last couple of years, I
 | Feature | Specification |
 | :--- | :--- |
 | **Airframe Material** | 5mm Foamboard & Bamboo Reinforcements |
-| **Control Channels** | 10 Channels (FlySky i6X + iA10B Receiver) |
+| **Control Channels** | 6 Channels (FlySky i6X + iA6B Receiver) |
 | **Power System** | Twin Brushless Motors + ESCs |
 | **Flight Battery** | 3S LiPo System |
 | **Onboard Camera** | SQ11 1080p action cam — *deferred: removed from the BOM to stay in budget (still counted in the mass sheet at 16 g)* |
-| **Special Features** | Retractable Landing Gear & Payload Parachute Drop |
+| **Special Features** | Fixed landing gear (DIY wire legs) & Payload Parachute Drop |
 
 ---
 
@@ -49,28 +49,25 @@ The full component list and budget breakdown are tracked below.
 | Item | Qty | Unit (USD) | Total (USD) | Notes |
 | :--- | ---: | ---: | ---: | :--- |
 | Foam Board | 5 | 6.67 | 33.35 | 5 mm Roco, 100 × 70 cm, SR 25 each at Jarir |
-| Bamboo Skewers (100 pcs) | 1 | 0.82 | 0.82 | Wing spars and pushrod sleeves |
-| Steel Pushrods 1.2 × 400 mm (30 pcs) | 1 | 12.80 | 12.80 | 1.2 mm is thin — sleeve the long tail runs |
-| Control Horns + Clevises (20 sets) | 1 | 15.65 | 15.65 | 4-hole horns and clevises |
-| Motor Pack: 1000KV + 40A ESC + 10×6 prop + SG90 | 2 | 28.27 | 56.53 | Twin setup — confirm 1000KV still matches the thrust numbers |
-| Transmitter + Receiver (FS-i6X + iA10B, 10 ch) | 1 | 103.03 | 103.03 | 10 ch needed; the iA6B 6 ch combo is $75.45 but has too few outputs |
-| SG90 Servos (10 pcs) | 1 | 15.97 | 15.97 | 9 g servos, 10 in the set |
+| Bamboo Skewers (100 pcs) | 1 | 0.82 | 0.82 | Wing spars; split a few for pushrod cores |
+| Motor Pack: 1000KV + 40A ESC + 10×6 prop + SG90 | 2 | 28.27 | 56.54 | One set per motor — confirm 1000KV still matches the thrust numbers |
+| Transmitter + Receiver (FS-i6X + iA6B, 6 ch) | 1 | 75.45 | 75.45 | Select the i6X + iA6B option; the iA10B variant is $103.03 |
+| SG90 Servos (10 pcs) | 1 | 15.97 | 15.97 | 6 used (2 ail, elev, rud, release, spare), 4 left over |
 | LiPo 3S 2200 mAh 50C XT60 (3-pack) | 1 | 54.72 | 54.72 | 3 packs = 3 flights; ~190 g each vs 165 g budgeted |
 | B3 LiPo Charger (2S–3S) | 1 | 19.58 | 19.58 | 10 W — about 3 h per pack |
-| Retractable Landing Gear (3 mm) | 3 | 16.58 | 49.75 | 1.1 m class — check it carries ~1.3 kg |
-| Wheels (5 pairs) | 1 | 21.58 | 21.58 | 3 mm axle |
-| Servo Extension Cables (10 × 30 cm) | 1 | 13.68 | 13.68 | 30 cm only covers mid-body runs |
-| Hobby Knife Set (10 blades) | 1 | 11.48 | 11.48 | Precision knife + spare blades |
+| Wheels (5 pairs) | 1 | 21.58 | 21.58 | 3 mm axle; 3 wheels used, rest are spares |
+| Servo Extension Cables (10 × 30 cm) | 1 | 13.68 | 13.68 | 30 cm reaches the wing roots and the tail |
 | Soldering Iron Kit (60 W) | 1 | 5.73 | 5.73 | Includes solder, 5 tips, sucker, stand |
 | Hook-and-Loop Velcro Strips | 1 | 4.24 | 4.24 | Hatch and battery securing |
 | Masking Tape 50 mm × 25 yd | 2 | 1.68 | 3.36 | Hinge taping and masking |
-| **Items subtotal** | **16** | | **422.27** | |
+| Steel Wire 3 mm (1 m, local) | 1 | 3.00 | 3.00 | Estimated local hardware price — gear legs and 1 mm pushrod ends |
+| **Items subtotal** | **13** | | **308.02** | |
 | Shipping (checkout allowance) | | | 20.84 | most lines ship free above SAR 250 |
-| **TOTAL** | | | **443.11** | funding request |
+| **TOTAL** | | | **328.86** | funding request |
 | Budget ceiling | | | 600.00 | project limit |
-| **Headroom** | | | **156.89** | |
+| **Headroom** | | | **271.14** | |
 
-*Prices from live amazon.sa / Jarir listings on **26 November 2026**, converted at the pegged rate SAR 3.75 = USD 1.00. [`BOM.csv`](BOM.csv) carries the purchase links. The hot glue gun is assumed already owned. The $503.64 request was submitted before this price check — the corrected figure is $443.11.*
+*Prices from live amazon.sa / Jarir listings on **26 November 2026**, converted at the pegged rate SAR 3.75 = USD 1.00. [`BOM.csv`](BOM.csv) carries the purchase links. The hot glue gun is assumed already owned. The $503.64 request was submitted before this price check — the corrected figure is $328.86. The retract set, control horns and steel pushrods were dropped from the order: they are replaced by the parts in [`CAD/STEP/`](CAD/STEP/) plus 3 mm wire from a local hardware store. Everything except the wire is a KSA listing with 2–4 day delivery; AliExpress runs 40–50% cheaper on the radio, motors and servos but ships in 3–5 weeks, which does not fit the 7 December target.*
 
 ---
 
@@ -96,12 +93,12 @@ The full component list and budget breakdown are tracked below.
 
 ### Phase 4: Electronics & Propulsion Installation
 1. **Solder Harnesses:** Solder bullet connectors between motors and flight computers, and solder both power leads in parallel to a single battery connector.
-2. **Mount Hardware:** Secure the twin motor mounts onto the wings, and install the 3 retractable landing gear bases onto reinforced mounting plates under the wings and nose.
+2. **Mount Hardware:** Secure the twin motor mounts onto the wings, and bolt the three wire gear legs into the printed Landing-Gear-Brackets under the wings and nose.
 3. **Control Linkages:** Install baby servos into their pre-cut pockets, mount control horns onto the control surfaces, and then connect pushrods with clevises set to neutral positions.
 
 
 ### Phase 5: Final Setup & Pre-Flight Check
-1. **Receiver & Camera Setup:** Connect all 10 channels to the receiver and mount the action camera in the nose section. MAKE SURE ITS CONNECTED TO A STORAGE DEVICE.
+1. **Receiver & Camera Setup:** Connect the receiver (aileron, elevator, rudder, throttle Y-lead, payload release, spare) and mount the action camera in the nose section. MAKE SURE ITS CONNECTED TO A STORAGE DEVICE.
 2. **Center of Gravity (CG) Balancing:** Place the battery in the nose bay, support the aircraft on your fingers at where the wings are, and adjust the placement of all the components until the plane balances perfectly level.
 3. **Pre-Flight Test:** Power on the transmitter first, connect the flight battery, and verify that all control surfaces move in the correct directions relative to stick inputs.
 
@@ -117,7 +114,8 @@ Atlas/
 ├── BOM.csv                      # Bill of Materials with purchase links
 ├── CAD/
 │   ├── Airfoils/                # NACA 25011 coordinates + airfoil definition
-│   └── Source files/            # Blender source + .glb export
+│   ├── Source files/            # Blender source + .glb export
+│   └── STEP/                    # STEP parts: ribs, horn, motor mount, gear bracket
 ├── Calculations/
 │   ├── Geometry/                # Atlas-Geometry V1.0 → V1.4 (measured dimensions)
 │   └── Mass/                    # Mass sheet + Mass-Budget.md
