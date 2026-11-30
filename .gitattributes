@@ -1,0 +1,10 @@
+# Keep binary assets binary: git must never rewrite line endings inside these.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.glb binary
+*.blend binary
+*.blend1 binary
+*.xlsx binary
+*.step text

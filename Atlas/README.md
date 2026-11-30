@@ -75,7 +75,7 @@ The full component list and budget breakdown are tracked below.
 
 ### Phase 1: Preparation & Workspace Setup
 1. **Prepare Workspace:** Clear a flat workbench, plug in your hot glue, and gather your craft knife, cutting mat, steel ruler, and soldering iron kit.
-2. **Print & Assemble Plans:** Open the 2D template files, and print them with a Tile Scale of 100% (THIS IS IMPORTANT), across A4 sheets. Then align the grid marks, tape them together, and cut out the paper shapes.
+2. **Print & Assemble Plans:** Print [`Plans/Atlas-Plans-1to1.pdf`](Plans/Atlas-Plans-1to1.pdf) at **100% scale** on A4 (THIS IS IMPORTANT). Check the 100 mm bar on page 1 with a ruler before anything else, then align the overlapping grid marks, tape the tiles together, and cut out the paper shapes.
 
 ### Phase 2: Cutting & Prepping Foamboard
 1. **Trace Patterns:** Lay the paper templates onto your foamboard sheets and pin them on with a toothpick. Lightly trace the outlines with a pencil.
@@ -114,6 +114,7 @@ Atlas/
 ├── BOM.csv                      # Bill of Materials with purchase links
 ├── CAD/
 │   ├── Airfoils/                # NACA 25011 coordinates + airfoil definition
+│   ├── Plans/                   # 1:1 A4 cutting templates (10 pages) + generator
 │   ├── Source files/            # Blender source + .glb export
 │   └── STEP/                    # STEP parts: ribs, horn, motor mount, gear bracket
 ├── Calculations/
