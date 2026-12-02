@@ -41,16 +41,16 @@ arrives.
 | **Avionics subtotal** | | | **189** |
 | Fixed gear legs, 3 mm wire | 3 | 14 | 42 |
 | Gear brackets (printed/ply) | 3 | 6 | 18 |
-| Wheels | 3 | 10 | 30 |
-| **Landing gear subtotal** | | | **90** |
+| Wheels (60 mm foam discs) | 3 | 6 | 18 |
+| **Landing gear subtotal** | | | **78** |
 | 3S 2200 mAh LiPo (one in flight) | 1 | 165 | 165 |
 | Velcro | - | - | 10 |
 | Hobby tape | - | - | 12 |
 | Extra glue, hinges, servo mounts | - | - | 25 |
 | **Battery and misc subtotal** | | | **212** |
-| **TOTAL (empty of Falcon-M)** | | | **1,297** |
+| **TOTAL (empty of Falcon-M)** | | | **1,285** |
 
-Check: 560 + 246 + 189 + 90 + 212 = 1,297 g. The 3 × 22 g retract units were replaced by wire legs and brackets
+Check: 560 + 246 + 189 + 78 + 212 = 1,285 g. The 3 × 22 g retract units were replaced by wire legs and brackets
 in the DIY pass, so this is an estimate until the wire is cut and weighed.
 
 **Note:** 16 g of that total is the SQ11 camera + MicroSD card, which were **removed from the BOM** to stay in
