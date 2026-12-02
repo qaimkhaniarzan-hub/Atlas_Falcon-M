@@ -1,5 +1,5 @@
-﻿Item Name,Quantity,Link,Unit Price (USD),Total (USD),Notes
-Foam Board,5,https://www.jarir.com/sa-en/roco-foam-boards-544046.html,6.67,33.35,"5 mm Roco 100 x 70 cm, SR 25 each at Jarir. Craft knife assumed already owned"
+Item Name,Quantity,Link,Unit Price (USD),Total (USD),Notes
+Foam Board,3,https://www.jarir.com/sa-en/roco-foam-boards-544046.html,6.67,20.01,"3 sheets: both wing halves off one, fuselage panels off the second, one spare. 5 mm Roco 100 x 70 cm, SR 25 each at Jarir"
 Bamboo Skewers (100 pcs),1,https://www.amazon.sa/dp/B07P3X8R4V,0.82,0.82,Wing spars; split a few for pushrod cores
 Motor Pack: 1000KV + 40A ESC + 10x6 prop + SG90,2,https://www.amazon.sa/dp/B0FRKL8DQY,28.27,56.54,One set per motor - confirm 1000KV still matches the thrust numbers
 "Transmitter + Receiver (FS-i6X + iA6B, 6 ch)",1,https://www.amazon.sa/dp/B07Z9YNP7S,75.45,75.45,Select the i6X + iA6B option. 6 ch covers ail/elev/rud/thr + release; the iA10B variant is 103.03
@@ -9,8 +9,8 @@ B3 LiPo Charger (2S-3S),1,https://www.amazon.sa/dp/B0H45DWCYB,19.58,19.58,10 W -
 Servo Extension Cables (10 x 30 cm),1,https://www.amazon.sa/dp/B07H88G5HQ,13.68,13.68,30 cm reaches the wing roots and the tail
 Soldering Iron Kit (60 W),1,https://www.amazon.sa/dp/B0F3W38BWD,5.73,5.73,"Includes solder, 5 tips, sucker, stand"
 Hook-and-Loop Velcro Strips,1,https://www.amazon.sa/dp/B0D9Y8H9F8,4.24,4.24,Hatch and battery securing
-Masking Tape 50 mm x 25 yd,2,https://www.amazon.sa/dp/B0GMR9RHVR,1.68,3.36,Hinge taping and masking
+Masking Tape 50 mm x 25 yd,1,https://www.amazon.sa/dp/B0GMR9RHVR,1.68,1.68,Hinge taping and masking - one roll covers a full airframe
 "Steel Wire 3 mm (1 m, local)",1,Hardware store,3.00,3.00,"Estimated, not an online listing - gear legs, axles and 1 mm pushrod ends. Wheels are 60 mm foam discs cut from the foam sheet (Plans page 11)"
-Items subtotal,12,,,286.44,Price check 26 Nov 2026 (SAR 3.75 = USD 1.00)
+Items subtotal,12,,,271.42,Price check 26 Nov 2026 (SAR 3.75 = USD 1.00)
 Shipping (checkout allowance),1,,20.84,20.84,Most lines ship free above SAR 250 - confirm at checkout
-TOTAL,12,,,307.28,Parts 286.44 + shipping 20.84; ceiling 600.00 (headroom 292.72)
+TOTAL,12,,,292.26,Parts 271.42 + shipping 20.84; ceiling 600.00 (headroom 307.74)
