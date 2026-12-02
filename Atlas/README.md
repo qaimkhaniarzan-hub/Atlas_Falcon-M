@@ -113,7 +113,6 @@ Atlas/
 ├── Plans/            # 1:1 A4 cutting templates (11 pages) + generator
 ├── CAD/
 │   ├── Airfoils/                # NACA 25011 coordinates + airfoil definition
-│   ├── Plans/                   # 1:1 A4 cutting templates (10 pages) + generator
 │   ├── Source files/            # Blender source + .glb export
 │   └── STEP/                    # STEP parts: ribs, horn, motor mount, gear bracket
 ├── Calculations/
