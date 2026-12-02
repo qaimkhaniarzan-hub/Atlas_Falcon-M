@@ -229,6 +229,7 @@ def instructions(s, n_pages):
         ("Helvetica", 8.8, "Stab half: 287 mm, root 142.9, tip 29.1. Same trick for the second half."),
         ("Helvetica", 8.8, "Fin: 143 mm tall, root 264, tip 126."),
         ("Helvetica", 8.8, "Ribs: NACA 25011 at five stations, one of each, two sets for both wings."),
+        ("Helvetica", 8.8, "Wheels: 60 mm foam discs, six of them, glued two per wheel on a 3 mm wire axle."),
         ("", 8, ""),
         ("Helvetica-Bold", 10.5, "4. Stations from the nose (mm)"),
         ("Helvetica", 8.8, "nose 0   |   wing LE 346   |   wing TE 488   |   main wheels 550-620"),
@@ -283,7 +284,7 @@ def main():
     parts.append(("FIN", "143 mm tall, root 264, tip 126 - one off",
                   FIN_ROOT, FIN_H, draw_fin))
 
-    n_pages = 2
+    n_pages = 3   # instructions + wheels
     for _, _, w, h, _ in parts:
         cols, rows = tiles_for(w, h)
         n_pages += cols * rows
@@ -313,6 +314,22 @@ def main():
         s.label(3, y0 + hi - lo + 4.0, "rib @ %d from root - chord %.1f mm" % (round(x), chord), 5.0)
         s.poly([(px * chord, py * chord + y0 - lo) for px, py in af])
         y0 += (hi - lo) + 13.0
+    s.end()
+    s.c.showPage()
+
+    # wheels
+    s.page += 1
+    s.ox = s.oy = 0.0
+    furniture(s, "WHEELS", "60 mm foam discs - six, glued two per wheel", 1, 1, n_pages)
+    s.begin(0, 0)
+    for row, cy in enumerate((18.0, 108.0)):
+        for col, cx in enumerate((30.0, 930.0, 1830.0)):
+            cx = 30.0 + col * 62.0
+            s.c.circle(s.X(cx), s.Y(cy + 30.0), 30.0 * mm, stroke=1, fill=0)
+            s.c.circle(s.X(cx), s.Y(cy + 30.0), 1.6 * mm, stroke=1, fill=0)
+            s.line(cx - 5, cy + 30.0, cx + 5, cy + 30.0, THIN)
+            s.line(cx, cy + 25.0, cx, cy + 35.0, THIN)
+            s.label(cx - 9, cy - 4.0, "layer %d  60 mm" % (row + 1), 5.0)
     s.end()
     s.c.showPage()
 

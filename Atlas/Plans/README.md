@@ -1,6 +1,6 @@
 # Atlas 1:1 plans
 
-`Atlas-Plans-1to1.pdf` - ten A4 pages of full-size cutting templates, generated from the
+`Atlas-Plans-1to1.pdf` - eleven A4 pages of full-size cutting templates, generated from the
 geometry sheet and the CAD model. Print at **100% / actual size**, never "fit to page".
 
 | Pages | Part | Size |
@@ -10,6 +10,7 @@ geometry sheet and the CAD model. Print at **100% / actual size**, never "fit to
 | 6-7 | horizontal stabiliser half | 287 mm half span, root 142.9, tip 29.1 |
 | 8-9 | fin | 143 mm tall, root 264, tip 126 |
 | 10 | wing ribs | NACA 25011 at five stations |
+| 11 | wheels | six 60 mm discs, two per wheel |
 
 Every page has a **100 mm calibration bar**. Measure it before cutting anything; if it is not
 100.0 mm the printer scaled the page and the templates are useless.
