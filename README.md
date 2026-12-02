@@ -22,7 +22,7 @@ resumes once Atlas has flown. The mission sequence in section 5 is the target en
 | Where the design is | Geometry measured (V1.0 → V1.4), mass estimated at **1.30 kg** empty, 2D airfoil polars run at Re 100,000 |
 | What is still missing | 3D stability run (no static margin recorded yet), CG table with and without payload, fuselage cross-section (wing/tail/rib templates now exist in `Atlas/Plans/`), STEP model of the full airframe |
 | Hardware | **None built yet** — everything in this repo is design and analysis |
-| Funding | BOM at **$292.26** against a $600 ceiling after the DIY pass — the request already submitted was $503.64, so it needs updating |
+| Funding | BOM at **$288.02** against a $600 ceiling after the DIY pass — the request already submitted was $503.64, so it needs updating |
 | Falcon-M | Blockout geometry only: no mass estimate, BOM, electronics or separation mechanism |
 
 Every number in the Calculation folders is an estimate or a simulation until it is replaced by a measurement.

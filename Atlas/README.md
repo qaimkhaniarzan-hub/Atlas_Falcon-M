@@ -7,7 +7,7 @@ Atlas is a custom scratch-built radio-controlled (RC) cargo airplane designed us
 
 <img width="1365" height="768" alt="gaga" src="https://github.com/user-attachments/assets/c4483255-7ae2-4acf-ad6e-42f3077bd0d8" />
 
-> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250). Current BOM: **$292.26** of $600 (see [`BOM.csv`](BOM.csv)).
+> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250). Current BOM: **$288.02** of $600 (see [`BOM.csv`](BOM.csv)).
 
 ---
 
@@ -20,7 +20,7 @@ Since I was young, I've always loved airplanes! Over the last couple of years, I
 ## Progress So Far
 
 ✅ **Project Scoping & Design:** Defined payload goals, twin-motor configuration, and channel requirements.  
-✅ **Bill of Materials (BOM):** Trimmed to 12 line items (tools + electronics + airframe) inside the $600 USD budget ceiling: **$271.42** in parts + **$20.84** shipping = **$292.26**. Prices re-checked against live listings on 26 November 2026. The landing gear, control horns and pushrods are made from the STEP parts instead of bought.  
+✅ **Bill of Materials (BOM):** Trimmed to 11 line items (tools + electronics + airframe) inside the $600 USD budget ceiling: **$267.18** in parts + **$20.84** shipping = **$288.02**. Prices re-checked against live listings on 26 November 2026. The landing gear, control horns and pushrods are made from the STEP parts instead of bought.  
 ✅ **Repository & CAD Modeling:** Created GitHub project structure and completed full 3D airframe blockout in Blender.  
 ⬜ **Verification & Funding:** Finalizing verification approval to secure project grant funds.  
 ⬜ **Templates & Printing:** Generating 1:1 scale printable 2D foamboard templates.  
@@ -52,21 +52,20 @@ The full component list and budget breakdown are tracked below.
 | Bamboo Skewers (100 pcs) | 1 | 0.82 | 0.82 | Wing spars; split a few for pushrod cores |
 | Motor Pack: 1000KV + 40A ESC + 10×6 prop + SG90 | 2 | 28.27 | 56.54 | One set per motor — confirm 1000KV still matches the thrust numbers |
 | Transmitter + Receiver (FS-i6X + iA6B, 6 ch) | 1 | 75.45 | 75.45 | Select the i6X + iA6B option; the iA10B variant is $103.03 |
-| SG90 Servos (10 pcs) | 1 | 15.97 | 15.97 | 6 used (2 ail, elev, rud, release, spare), 4 left over |
+| SG90 Servos (10 pcs) | 1 | 15.97 | 15.97 | 5 fly (2 ail, elev, rud, release); the 2 packed with the motors are the first spares, the other 5 are the crash kit |
 | LiPo 3S 2200 mAh 50C XT60 (3-pack) | 1 | 54.72 | 54.72 | 3 packs = 3 flights; ~190 g each vs 165 g budgeted |
 | B3 LiPo Charger (2S–3S) | 1 | 19.58 | 19.58 | 10 W — about 3 h per pack |
 | Servo Extension Cables (10 × 30 cm) | 1 | 13.68 | 13.68 | 30 cm reaches the wing roots and the tail |
 | Soldering Iron Kit (60 W) | 1 | 5.73 | 5.73 | Includes solder, 5 tips, sucker, stand |
-| Hook-and-Loop Velcro Strips | 1 | 4.24 | 4.24 | Hatch and battery securing |
 | Masking Tape 50 mm × 25 yd | 1 | 1.68 | 1.68 | Hinge taping and masking — one roll covers a full airframe |
 | Steel Wire 3 mm (1 m, local) | 1 | 3.00 | 3.00 | Estimated local hardware price — gear legs and 1 mm pushrod ends |
-| **Items subtotal** | **12** | | **271.42** | |
+| **Items subtotal** | **11** | | **267.18** | |
 | Shipping (checkout allowance) | | | 20.84 | most lines ship free above SAR 250 |
-| **TOTAL** | | | **292.26** | funding request |
+| **TOTAL** | | | **288.02** | funding request |
 | Budget ceiling | | | 600.00 | project limit |
-| **Headroom** | | | **307.74** | |
+| **Headroom** | | | **311.98** | |
 
-*Prices from live amazon.sa / Jarir listings on **26 November 2026**, converted at the pegged rate SAR 3.75 = USD 1.00. [`BOM.csv`](BOM.csv) carries the purchase links. The hot glue gun is assumed already owned. The $503.64 request was submitted before this price check — the corrected figure is $292.26. The 5-pair wheel pack is gone: the wheels are six 60 mm foam discs cut from the spare sheet (page 11 of the plans) on 3 mm wire axles. The retract set, control horns and steel pushrods were dropped from the order: they are replaced by the parts in [`CAD/STEP/`](CAD/STEP/) plus 3 mm wire from a local hardware store. Everything except the wire is a KSA listing with 2–4 day delivery; AliExpress runs 40–50% cheaper on the radio, motors and servos but ships in 3–5 weeks, which does not fit the 7 December target.*
+*Prices from live amazon.sa / Jarir listings on **26 November 2026**, converted at the pegged rate SAR 3.75 = USD 1.00. [`BOM.csv`](BOM.csv) carries the purchase links. The hot glue gun is assumed already owned. The $503.64 request was submitted before this price check — the corrected figure is $288.02. The 5-pair wheel pack is gone: the wheels are six 60 mm foam discs cut from the spare sheet (page 11 of the plans) on 3 mm wire axles. The retract set, control horns and steel pushrods were dropped from the order: they are replaced by the parts in [`CAD/STEP/`](CAD/STEP/) plus 3 mm wire from a local hardware store. Everything except the wire is a KSA listing with 2–4 day delivery; AliExpress runs 40–50% cheaper on the radio, motors and servos but ships in 3–5 weeks, which does not fit the 7 December target.*
 
 ---
 
