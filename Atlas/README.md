@@ -110,6 +110,7 @@ then fly weee
 Atlas/
 ├── README.md
 ├── BOM.csv                      # Bill of Materials with purchase links
+├── Plans/            # 1:1 A4 cutting templates (11 pages) + generator
 ├── CAD/
 │   ├── Airfoils/                # NACA 25011 coordinates + airfoil definition
 │   ├── Plans/                   # 1:1 A4 cutting templates (10 pages) + generator
