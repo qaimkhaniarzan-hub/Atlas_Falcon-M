@@ -86,13 +86,11 @@ if __name__ == "__main__":
     gmsh.option.setNumber("General.Terminal", 0)
 
     print("wing ribs")
-    occ = new_model("rib_root")
-    rib(occ, 142.0, FOAM, "Wing-Rib-Root")
-    finish(os.path.join(HERE, "Wing-Rib-Root.step"))
-
-    occ = new_model("rib_tip")
-    rib(occ, 59.6, FOAM, "Wing-Rib-Tip")
-    finish(os.path.join(HERE, "Wing-Rib-Tip.step"))
+    for label, chord in (("Root", 142.0), ("Mid-121", 121.4), ("Mid-101", 100.8),
+                         ("Mid-80", 80.2), ("Tip", 59.6)):
+        occ = new_model("rib_" + label)
+        rib(occ, chord, FOAM, "Wing-Rib-" + label)
+        finish(os.path.join(HERE, "Wing-Rib-%s.step" % label))
 
     print("fittings")
     occ = new_model("horn")
