@@ -1,15 +1,15 @@
-Item Name,Quantity,Link,Unit Price (USD),Total (USD),Notes
-Foam Board,3,https://www.jarir.com/sa-en/roco-foam-boards-544046.html,6.67,20.01,"3 sheets: both wing halves off one, fuselage panels off the second, one spare. 5 mm Roco 100 x 70 cm, SR 25 each at Jarir"
-Bamboo Skewers (100 pcs),1,https://www.amazon.sa/dp/B07P3X8R4V,0.82,0.82,Wing spars; split a few for pushrod cores
-Motor Pack: 1000KV + 40A ESC + 10x6 prop + SG90,2,https://www.amazon.sa/dp/B0FRKL8DQY,28.27,56.54,One set per motor - confirm 1000KV still matches the thrust numbers
-"Transmitter + Receiver (FS-i6X + iA6B, 6 ch)",1,https://www.amazon.sa/dp/B07Z9YNP7S,75.45,75.45,Select the i6X + iA6B option. 6 ch covers ail/elev/rud/thr + release; the iA10B variant is 103.03
-SG90 Servos (10 pcs),1,https://www.amazon.sa/dp/B00X7CJZWM,15.97,15.97,"5 fly (2 ail, elev, rud, release); the 2 packed with the motors are the first spares, the other 5 are the crash kit"
-LiPo 3S 2200 mAh 50C XT60 (3-pack),1,https://www.amazon.sa/dp/B0H87NV631,54.72,54.72,3 packs = 3 flights; ~190 g each vs 165 g budgeted
-B3 LiPo Charger (2S-3S),1,https://www.amazon.sa/dp/B0H45DWCYB,19.58,19.58,10 W - about 3 h per pack
-Servo Extension Cables (10 x 30 cm),1,https://www.amazon.sa/dp/B07H88G5HQ,13.68,13.68,30 cm reaches the wing roots and the tail
-Soldering Iron Kit (60 W),1,https://www.amazon.sa/dp/B0F3W38BWD,5.73,5.73,"Includes solder, 5 tips, sucker, stand"
-Masking Tape 50 mm x 25 yd,1,https://www.amazon.sa/dp/B0GMR9RHVR,1.68,1.68,Hinge taping and masking - one roll covers a full airframe
-"Steel Wire 3 mm (1 m, local)",1,Hardware store,3.00,3.00,"Estimated, not an online listing - gear legs, axles and 1 mm pushrod ends. Wheels are 60 mm foam discs cut from the foam sheet (Plans page 11)"
-Items subtotal,11,,,267.18,Price check 26 Nov 2026 (SAR 3.75 = USD 1.00)
-Shipping (checkout allowance),1,,20.84,20.84,Most lines ship free above SAR 250 - confirm at checkout
-TOTAL,11,,,288.02,Parts 267.18 + shipping 20.84; ceiling 600.00 (headroom 311.98)
+﻿Item Name,Quantity,Link,Unit Price (USD),Total (USD),Notes
+Foam Board (5 mm, 100 x 70 cm),2,https://www.jarir.com/sa-en/roco-foam-boards-544046.html,6.67,13.34,"Local Jarir, SR 25 each. One sheet does both wing halves, one does the fuselage panels. Not worth shipping from AliExpress"
+Bamboo Skewers (100 pcs),1,Hardware store,0.82,0.82,"Local. Wing spars, split for pushrod cores"
+A2212 1000KV + 30A ESC + 1045 prop (combo),2,https://www.aliexpress.com/w/wholesale-a2212-1000kv-30a-esc-1045-prop.html,8.50,17.00,"AliExpress estimate $8-9 per combo, confirm at checkout. One per motor"
+"FlySky FS-i6X + iA6B (6 ch)",1,https://www.aliexpress.com/w/wholesale-fs-i6x-ia6b.html,41.99,41.99,"Measured: AliExpress lists this combo at 278.64 CNY = $41.99"
+SG90 Servos (5 pcs),1,https://www.aliexpress.com/w/wholesale-sg90-servo-5pcs.html,5.90,5.90,"Measured: 5-pack tracking around $5.90. Exactly the 5 the aircraft needs - 2 aileron, elevator, rudder, release"
+LiPo 3S 2200 mAh 25C,1,https://www.aliexpress.com/w/wholesale-3s-2200mah-25c-lipo.html,12.00,12.00,"One pack, as asked. Estimate $12; about 3 h per charge on the B3"
+B3 LiPo Charger (2S-3S),1,https://www.aliexpress.com/w/wholesale-b3-lipo-charger.html,6.15,6.15,"Measured: ranged $4.99-$6.69 on AliExpress readings"
+Servo Extension Cable 30 cm (5 pcs),1,https://www.aliexpress.com/w/wholesale-servo-extension-cable-30cm.html,3.50,3.50,"Estimate. Five leads: 2 aileron, elevator, rudder, release"
+Soldering Iron Kit (60 W),1,https://www.aliexpress.com/w/wholesale-soldering-iron-kit-60w.html,4.50,4.50,"Estimate. XT60 and motor bullets"
+Masking Tape 50 mm x 25 yd,1,Hardware store,1.68,1.68,"Local. Hinging and masking"
+Steel Wire 3 mm (1 m),1,Hardware store,3.00,3.00,"Local hardware price. Gear legs, axles, 1 mm pushrod ends"
+Items subtotal,11,,,109.88,No customs or duties included
+Shipping,1,,0.00,0.00,AliExpress standard shipping is free on these listings; local items collected in person
+TOTAL,11,,,109.88,AliExpress + local hardware; ceiling 600.00 (headroom 490.12)

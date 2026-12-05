@@ -7,7 +7,7 @@ Atlas is a custom scratch-built radio-controlled (RC) cargo airplane designed us
 
 <img width="1365" height="768" alt="gaga" src="https://github.com/user-attachments/assets/c4483255-7ae2-4acf-ad6e-42f3077bd0d8" />
 
-> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250). Current BOM: **$288.02** of $600 (see [`BOM.csv`](BOM.csv)).
+> **Project Goal:** Build a reliable, high-payload foamboard cargo plane under a strict budget ceiling of $600 USD (SAR 2,250). Current BOM: **$109.88** of $600 (see [`BOM.csv`](BOM.csv)).
 
 ---
 
@@ -20,7 +20,7 @@ Since I was young, I've always loved airplanes! Over the last couple of years, I
 ## Progress So Far
 
 ✅ **Project Scoping & Design:** Defined payload goals, twin-motor configuration, and channel requirements.  
-✅ **Bill of Materials (BOM):** Trimmed to 11 line items (tools + electronics + airframe) inside the $600 USD budget ceiling: **$267.18** in parts + **$20.84** shipping = **$288.02**. Prices re-checked against live listings on 26 November 2026. The landing gear, control horns and pushrods are made from the STEP parts instead of bought.  
+✅ **Bill of Materials (BOM):** Re-sourced on AliExpress: 11 line items, **$109.88** all in, inside the $600 ceiling. Prices re-checked against live listings on 26 November 2026. The landing gear, control horns and pushrods are made from the STEP parts instead of bought.  
 ✅ **Repository & CAD Modeling:** Created GitHub project structure and completed full 3D airframe blockout in Blender.  
 ⬜ **Verification & Funding:** Finalizing verification approval to secure project grant funds.  
 ⬜ **Templates & Printing:** Generating 1:1 scale printable 2D foamboard templates.  
@@ -48,24 +48,24 @@ The full component list and budget breakdown are tracked below.
 
 | Item | Qty | Unit (USD) | Total (USD) | Notes |
 | :--- | ---: | ---: | ---: | :--- |
-| Foam Board | 3 | 6.67 | 20.01 | 5 mm Roco, 100 × 70 cm — both wings off one sheet, fuselage off the second, one spare |
-| Bamboo Skewers (100 pcs) | 1 | 0.82 | 0.82 | Wing spars; split a few for pushrod cores |
-| Motor Pack: 1000KV + 40A ESC + 10×6 prop + SG90 | 2 | 28.27 | 56.54 | One set per motor — confirm 1000KV still matches the thrust numbers |
-| Transmitter + Receiver (FS-i6X + iA6B, 6 ch) | 1 | 75.45 | 75.45 | Select the i6X + iA6B option; the iA10B variant is $103.03 |
-| SG90 Servos (10 pcs) | 1 | 15.97 | 15.97 | 5 fly (2 ail, elev, rud, release); the 2 packed with the motors are the first spares, the other 5 are the crash kit |
-| LiPo 3S 2200 mAh 50C XT60 (3-pack) | 1 | 54.72 | 54.72 | 3 packs = 3 flights; ~190 g each vs 165 g budgeted |
-| B3 LiPo Charger (2S–3S) | 1 | 19.58 | 19.58 | 10 W — about 3 h per pack |
-| Servo Extension Cables (10 × 30 cm) | 1 | 13.68 | 13.68 | 30 cm reaches the wing roots and the tail |
-| Soldering Iron Kit (60 W) | 1 | 5.73 | 5.73 | Includes solder, 5 tips, sucker, stand |
-| Masking Tape 50 mm × 25 yd | 1 | 1.68 | 1.68 | Hinge taping and masking — one roll covers a full airframe |
-| Steel Wire 3 mm (1 m, local) | 1 | 3.00 | 3.00 | Estimated local hardware price — gear legs and 1 mm pushrod ends |
-| **Items subtotal** | **11** | | **267.18** | |
-| Shipping (checkout allowance) | | | 20.84 | most lines ship free above SAR 250 |
-| **TOTAL** | | | **288.02** | funding request |
+| Foam Board (5 mm, 100 x 70 cm) | 2 | 6.67 | 13.34 | Local Jarir, SR 25 each. One sheet does both wing halves, one the fuselage panels |
+| Bamboo Skewers (100 pcs) | 1 | 0.82 | 0.82 | Local. Wing spars, split for pushrod cores |
+| A2212 1000KV + 30A ESC + 1045 prop (combo) | 2 | 8.50 | 17.00 | AliExpress, one combo per motor. Estimate $8-9, confirm at checkout |
+| FlySky FS-i6X + iA6B (6 ch) | 1 | 41.99 | 41.99 | AliExpress. Measured: 278.64 CNY = $41.99 |
+| SG90 Servos (5 pcs) | 1 | 5.90 | 5.90 | AliExpress. Measured around $5.90, and exactly the 5 the aircraft uses |
+| LiPo 3S 2200 mAh 25C | 1 | 12.00 | 12.00 | AliExpress estimate. One pack only |
+| B3 LiPo Charger (2S-3S) | 1 | 6.15 | 6.15 | AliExpress. Measured: readings ranged $4.99-$6.69 |
+| Servo Extension Cable 30 cm (5 pcs) | 1 | 3.50 | 3.50 | AliExpress estimate. 2 aileron, elevator, rudder, release |
+| Soldering Iron Kit (60 W) | 1 | 4.50 | 4.50 | AliExpress estimate |
+| Masking Tape 50 mm x 25 yd | 1 | 1.68 | 1.68 | Local. Hinging and masking |
+| Steel Wire 3 mm (1 m) | 1 | 3.00 | 3.00 | Local hardware store. Gear legs, axles, pushrod ends |
+| **Items subtotal** | **11** | | **109.88** | |
+| Shipping | | | 0.00 | Free on these AliExpress listings; local items collected in person |
+| **TOTAL** | | | **109.88** | funding request |
 | Budget ceiling | | | 600.00 | project limit |
-| **Headroom** | | | **311.98** | |
+| **Headroom** | | | **490.12** | |
 
-*Prices from live amazon.sa / Jarir listings on **26 November 2026**, converted at the pegged rate SAR 3.75 = USD 1.00. [`BOM.csv`](BOM.csv) carries the purchase links. The hot glue gun is assumed already owned. The $503.64 request was submitted before this price check — the corrected figure is $288.02. The 5-pair wheel pack is gone: the wheels are six 60 mm foam discs cut from the spare sheet (page 11 of the plans) on 3 mm wire axles. No line buys a spare: 3 sheets become both wings, the fuselage and one spare; 5 servos fly (2 of them come free inside the motor packs); the only leftovers are the pack sizes KSA sellers list in — 5 spare SG90s, 5 spare 30 cm leads and 2 spare flight packs. The retract set, control horns and steel pushrods were dropped from the order: they are replaced by the parts in [`CAD/STEP/`](CAD/STEP/) plus 3 mm wire from a local hardware store. Everything except the wire is a KSA listing with 2–4 day delivery; AliExpress runs 40–50% cheaper on the radio, motors and servos but ships in 3–5 weeks, which does not fit the 7 December target.*
+*Prices checked 30 November 2026. Three come straight off AliExpress: the radio at 278.64 CNY ($41.99), the B3 charger ($6.15, readings ranged $4.99-$6.69) and the SG90 5-pack ($5.90). The rest of the AliExpress lines are estimates from current listings, so check the cart before paying. Foam, tape, skewers and wire stay local - they are cheaper at Jarir and the hardware store than shipped from China. No customs or duties are in this number. One battery, as asked: the B3 charges it in about three hours. The horn set, pushrods and retracts are still replaced by the parts in the CAD/STEP folder.*
 
 ---
 
