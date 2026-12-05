@@ -2,7 +2,7 @@
 # Atlas Cargo Airplane
 
 Atlas is a custom scratch-built radio-controlled (RC) cargo airplane designed using foamboard, a twin-motor setup, and modular electronic systems. It is meant to house my custom aerial vehicle called Falcon-M
-> Both are currently under developement
+> Both are currently under development
 > This repository contains the complete Bill of Materials (BOM), 3D design models, 2D printable templates, electrical layouts, and step-by-step build documentation.
 
 <img width="1365" height="768" alt="gaga" src="https://github.com/user-attachments/assets/c4483255-7ae2-4acf-ad6e-42f3077bd0d8" />
@@ -13,19 +13,21 @@ Atlas is a custom scratch-built radio-controlled (RC) cargo airplane designed us
 
 ## About The Project
 
-Since I was young, I've always loved airplanes! Over the last couple of years, I really wanted to build my own RC plane, but I lacked the motivation and funding to bring it to life. Getting the opportunity to build Atlas makes this project an incredible journey, and it's going to be very fun to construct, test, and fly.
+Since I was young, I've always loved airplanes! Over the last couple of years, I really wanted to build my own RC plane, but I lacked the motivation and funding to bring it to life. Building Atlas is the reason I finally started: a big, slow foamboard cargo plane that flies, carries my Falcon-M payload, and costs less than a phone.
 
 ---
 
 ## Progress So Far
 
-✅ **Project Scoping & Design:** Defined payload goals, twin-motor configuration, and channel requirements.  
-✅ **Bill of Materials (BOM):** Re-sourced on AliExpress: 11 line items, **$109.88** all in, inside the $600 ceiling. Prices re-checked against live listings on 26 November 2026. The landing gear, control horns and pushrods are made from the STEP parts instead of bought.  
-✅ **Repository & CAD Modeling:** Created GitHub project structure and completed full 3D airframe blockout in Blender.  
-⬜ **Verification & Funding:** Finalizing verification approval to secure project grant funds.  
-⬜ **Templates & Printing:** Generating 1:1 scale printable 2D foamboard templates.  
-⬜ **Airframe Build:** Cutting foamboard and assembling the fuselage, wing spar, and control surfaces.  
-⬜ **Electronics & Maiden Flight:** Installing power system, servos, camera, and completing first test flight.  
+**Design and CAD** - the airframe is drawn full size in STEP: wing, stabiliser, fin, fuselage box and an assembly with every part at its station, plus the five ribs and the fittings I make myself ([`CAD/STEP/`](CAD/STEP/)). Sizes come from the geometry sheet, so the model and the numbers agree.
+
+**Plans** - 1:1 A4 templates, 11 pages, print at 100% and tape together ([`Plans/`](Plans/)). Page 11 has the foam wheels.
+
+**Bill of materials** - 11 lines, **$109.88** for the whole aircraft, sourced on AliExpress ([`BOM.csv`](BOM.csv)).
+
+**Build** - not started. The next real step is cutting foamboard: wing halves first, then the fuselage box.
+
+**Flight** - dual-motor thrust test, then glide tests with ballast, then powered. Target date 7 December 2026.
 
 ---
 
@@ -81,17 +83,17 @@ The full component list and budget breakdown are tracked below.
    * **Solid Lines:** Full cuts through foam and paper.
    * **Score Cuts:** Partial cuts through top paper layer only for folding.
    * **Bevel Lines:** 45° angle scrapes for control surface hinges and wing edges.
-3. **Cut Components:** Use a fresh craft knife blade held at a low angle along a steel ruler to make crisp cuts without tearing the foam. :)
+3. **Cut Components:** Use a fresh craft knife blade held at a low angle along a steel ruler to make crisp cuts without tearing the foam.
 
 ### Phase 3: Airframe Assembly
 1. **Build Fuselage Box:** Score-cut fuselage fold lines, run hot glue down the internal joints, fold the sides upward to form the box cargo fuselage, and then reinforce the inner bottom keel with a bamboo skewer.
 2. **Construct Wing & Spar:** Glue a double-layered foamboard spar that's reinforced with a bamboo skewer at the spot where the wings will be. Fold the top foam skin over, and the glue down the trailing edge. Slide the wing through the fuselage center cutout and glue it on there securely.
-3. **Attach Tail Assembly:** Glue the horizontal and vertical stabilizers onto the rear tail boom. MAKE SURE they're perfectly square (90°) to the wing plane!!!@@
+3. **Attach Tail Assembly:** Glue the fin to the tail of the fuselage, then the stabiliser on top of the fin. Check both are square to the wing plane before the glue sets.
 
 
 ### Phase 4: Electronics & Propulsion Installation
-1. **Solder Harnesses:** Solder bullet connectors between motors and flight computers, and solder both power leads in parallel to a single battery connector.
-2. **Mount Hardware:** Secure the twin motor mounts onto the wings, and bolt the three wire gear legs into the printed Landing-Gear-Brackets under the wings and nose.
+1. **Solder Harnesses:** Solder bullet connectors between each motor and its ESC, and solder both power leads in parallel to a single battery connector.
+2. **Mount Hardware:** Secure the twin motor mounts onto the wings, and bolt the wire gear legs into the 3 mm ply brackets (`CAD/STEP/Landing-Gear-Bracket.step`) under the wings and nose; the wheels are foam discs cut from page 11 of the plans.
 3. **Control Linkages:** Install baby servos into their pre-cut pockets, mount control horns onto the control surfaces, and then connect pushrods with clevises set to neutral positions.
 
 
@@ -100,7 +102,7 @@ The full component list and budget breakdown are tracked below.
 2. **Center of Gravity (CG) Balancing:** Place the battery in the nose bay, support the aircraft on your fingers at where the wings are, and adjust the placement of all the components until the plane balances perfectly level.
 3. **Pre-Flight Test:** Power on the transmitter first, connect the flight battery, and verify that all control surfaces move in the correct directions relative to stick inputs.
 
-then fly weee
+Then fly it.
 
 ---
 
@@ -114,7 +116,7 @@ Atlas/
 ├── CAD/
 │   ├── Airfoils/                # NACA 25011 coordinates + airfoil definition
 │   ├── Source files/            # Blender source + .glb export
-│   └── STEP/                    # STEP parts: ribs, horn, motor mount, gear bracket
+│   └── STEP/                    # full airframe, ribs and fittings (.step)
 ├── Calculations/
 │   ├── Geometry/                # Atlas-Geometry V1.0 → V1.4 (measured dimensions)
 │   └── Mass/                    # Mass sheet + Mass-Budget.md
