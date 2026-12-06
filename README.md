@@ -14,29 +14,25 @@ Welcome to my project. This readme includes:
 
 ## Project status — 26 November 2026
 
-**Atlas first, Falcon-M after.** Atlas has a hard target of flying by 7 December 2026; Falcon-M design work
-resumes once Atlas has flown. The mission sequence in section 5 is the target end state, not the current state.
+**Atlas first, Falcon-M after.** Atlas is meant to house Falcon-M, and for that reason must be complete first. Falcon-M however is a prototype concept project that has only entered an early development phase. more attention will be put toward it after Atlas is complete
 
 | | |
 | :--- | :--- |
-| Where the design is | Geometry measured (V1.0 → V1.4), mass estimated at **1.30 kg** empty, 2D airfoil polars run at Re 100,000 |
-| What is still missing | 3D stability run (no static margin recorded yet), CG table with and without payload, fuselage cross-section (wing/tail/rib templates now exist in `Atlas/Plans/`), STEP model of the full airframe |
-| Hardware | **None built yet** — everything in this repo is design and analysis |
-| Funding | BOM at **$288.02** against a $600 ceiling after the DIY pass — the request already submitted was $503.64, so it needs updating |
+| Where the design is | The design is fully complete and I am waiting on physical components at this stage |
 | Falcon-M | Blockout geometry only: no mass estimate, BOM, electronics or separation mechanism |
 
 Every number in the Calculation folders is an estimate or a simulation until it is replaced by a measurement.
+Numbers in the Geometry folder are calculated known values
 
 ### Scale
 
 ![Atlas beside a human figure](Joint/References/render%20scale.png)
 
-*Atlas at its 1.43 m span, shown against a human figure. Renders are illustrative — dimensions live in the
-Calculation sheets, not in the pictures.*
+*Atlas at its 1.43 m span, shown against a human figure.*
 
 ![Falcon-M beside a human figure](Joint/References/Falcon-M_Scale.png)
 
-*Falcon-M at 0.243 m tall in its current blockout, against the same figure. Provisional geometry.*
+*Falcon-M at 0.243 m tall in its current blockout, against the same figure.*
 
 
 # 1.**Overview**
@@ -85,18 +81,13 @@ CAD: CAD models, design references, technical drawings, and exported models.
 
 Documentation: Project-specific documentation, design explanations, and technical notes.
 
-**What exists right now:** `Atlas/` has `BOM.csv`, `Calculations/` (Geometry, Mass), `CAD/` (Airfoils, Source
-files) and `Testing/`. `Atlas/Electronics/`, `Atlas/Documentation/` and the `Electronics`, `Documentation` and
-`Testing` folders under `Falcon-M/` do not exist yet. `Falcon-M/` currently has a `README.md`, preliminary
-geometry and a CAD blockout only.
+
 
 The purpose of separating these directories is to keep the engineering work organised and make it easier to track development.
 
 # **3. Reproducing This Project**
 
-This section is intended to help someone understand the project and reproduce its engineering work.
-
->The project is being developed incrementally. Not every design or system is complete, and some sections may contain preliminary designs, calculations, or simulations rather than verified physical results.
+This section is intended to help someone understand the project and reproduce my engineering work.
 
 To reproduce the work:
 
@@ -114,18 +105,18 @@ Compare any reproduced results against the recorded measurements and observation
 
 **Software and tools**
 
-The specific software and tools used will be documented within their respective project folders.
+Block out geometry and preliminary geometric verification: Blender 5.3
+Aerodynamic analysis and airfoil analysis : XFLR5
+Detailed CAD: Python and Onshape
 
-Where applicable, individual files should include their software version, dependencies, units, assumptions, and instructions for opening or running them.
-
-Reproducibility principle: Designs, calculations, and test results should be documented sufficiently for another person to understand what was done, why it was done, and how the results were obtained.
+All software used is free and available without any further details.
 
 #**4.Background**
 
-I started this project because of my love for aviation. Ever since i was a little tiny ostrich egg, i loved planes a lot. I want to be a plane when i grow up. Thus, i wanted to make a plane, but i have no money cuz im just an ostrich. I then started this project as a rough mess in hack club stardance, but had no motivation to finish it and no actual funding cuz there were so many ppl. Now, I'm continuing Atlas, the original project, with a side project Falcon-M, for fallen. I have the motivation since i really wanna go to the live event, and i hope to get the funding too from hack club fallen. I hope to learn alot from this project, like aerospace design roadmaps, how much testing u really needa do b4 building smth, and how to actually make my first working hardware project. I hope you have as much fun building this as i have.
+I started this project because of my love for aviation. Ever since i was a little tiny ostrich egg, i loved planes a lot. I want to be a plane when i grow up. Thus, i wanted to make a plane, but i have no money cuz im just an ostrich. I then started this project as a rough mess in hack club stardance, but had no motivation to finish it and no actual funding cuz there were so many ppl. Now, I'm continuing Atlas, the original project, with a side project Falcon-M, for fallen. I have the motivation since i really wanna go to the live event, and i hope to get the funding too from hack club fallen. I hope to learn alot from this project, like aerospace design roadmaps, how much testing u really needa do b4 building smth, and how to actually make my first working hardware project. I hope you have as much fun building this as I have.
 
 #**5.Mission Sequence**
-The following describes the intended mission. It is a target operational sequence, not a claim that the complete system has already been built or tested.
+The following describes the intended mission. 
 
 **Phase 1 — Ground preparation**
 
