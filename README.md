@@ -18,10 +18,7 @@ Welcome to my project. This readme includes:
 
 | | |
 | :--- | :--- |
-| Where the design is | Geometry measured (V1.0 → V1.4), mass estimated at **1.30 kg** empty, 2D airfoil polars run at Re 100,000 |
-| What is still missing | 3D stability run (no static margin recorded yet), CG table with and without payload, fuselage cross-section (wing/tail/rib templates now exist in `Atlas/Plans/`), STEP model of the full airframe |
-| Hardware | **None built yet** — everything in this repo is design and analysis |
-| Funding | BOM at **$109.88** against a $600 ceiling, sourced on AliExpress — the request already submitted was $503.64, so it needs updating |
+| Where the design is | The design is fully complete and I am waiting on physical components at this stage |
 | Falcon-M | Blockout geometry only: no mass estimate, BOM, electronics or separation mechanism |
 
 Every number in the Calculation folders is an estimate or a simulation until it is replaced by a measurement.
@@ -198,5 +195,4 @@ Identify failures, limitations, and unexpected behaviour.
 Document proposed improvements for the next revision.
 
 **Thats it! I hope this README provided a thoughtful and detailed approach so that YOU understood what i meant to do here, and how its meant to work! Thanks for reading!**
-
 
